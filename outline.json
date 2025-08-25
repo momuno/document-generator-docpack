@@ -1,0 +1,111 @@
+{
+  "title": "Document Generator Comprehensive Guide",
+  "general_instruction": "This document serves as a comprehensive guide to the Document Generator app, detailing its purpose, vision, usage, and future aspirations. It is structured to provide not only a 'how-to' but also context on its implementation and potential applications. It is a \"manual\" for the document generator that can be given to LLMs, assistants, and even users, in markdown format, and that describes what it is, how it works, and most importantly, how to write the outline.json files that are required to be fed into the editor screen. ",
+  "resources": [
+    {
+      "key": "resource_1",
+      "path": "doc gen app README.md",
+      "title": "doc gen app README.md",
+      "description": "Overview and setup instructions for the Document Generator app, including architectural details and technology stack."
+    },
+    {
+      "key": "resource_2",
+      "path": "document_generator_recipe.json",
+      "title": "document_generator_recipe.json",
+      "description": "A recipe used by the doc gen app. Configuration and process details for document generation using the Document Generator, outlining the role of LLMs and recipe execution."
+    },
+    {
+      "key": "resource_3",
+      "path": "generate_docpack.json",
+      "title": "generate_docpack.json",
+      "description": "A recipe used by the doc gen app. Configures the generation of document outlines, specifying parameters such as the LLM model and output directory."
+    },
+    {
+      "key": "resource_4",
+      "path": "generate_outline.json",
+      "title": "generate_outline.json",
+      "description": "A recipe used by the doc gen app. Facilitates the creation of document outlines using LLM models, with details on setting up the output environment and resource utilization."
+    },
+    {
+      "key": "resource_5",
+      "path": "doc gen recipe README.md",
+      "title": "doc gen recipe README.md",
+      "description": "Instructions for generating documents from JSON outlines using the 'recipe-tool', including format specifications and usage examples."
+    },
+    {
+      "key": "resource_6",
+      "path": "outline.py",
+      "title": "outline.py",
+      "description": "Data models for Document Generator app, specifically the Outline, which is what the doc gen app uses to structure the document data.  this outline structure is created by the generate_outline.json recipe.  It is used as input to the document_generator_recipe.json recipe to create the document itself.  It provides structure for resources, sections, and outlines with serialization utilities."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "prompt": "Introduce the Document Generator, covering the intent and purpose of the app.  Make this section brief. no more than 2 paragraphs MAX.",
+      "sections": [],
+      "refs": [
+        "resource_1"
+      ]
+    },
+    {
+      "title": "Vision and Use Cases",
+      "prompt": "Explain the vision behind the Document Generator and provide detailed use cases.",
+      "sections": [],
+      "refs": [
+        "resource_1"
+      ]
+    },
+    {
+      "title": "How to Use the Document Generator",
+      "prompt": "Provide an intro to the section on how to use the Document Generator. more detailed instructions, including local install and setup (if desired... typically the dev option), are in subsequent sections.",
+      "sections": [
+        {
+          "title": "Creating and Updating Documents",
+          "prompt": "Explain how to create documents using the app, including loading templates and building documents from prompts.  Also discuss saving and importing again for further updates to regenerate.",
+          "sections": [],
+          "refs": [
+            "resource_1"
+          ]
+        },
+        {
+          "title": "Local Installation and Setup",
+          "prompt": "Describe the process for installing and configuring the Document Generator locally.",
+          "sections": [],
+          "refs": [
+            "resource_1"
+          ]
+        }
+      ],
+      "refs": []
+    },
+    {
+      "title": "Understanding Recipes",
+      "prompt": "Detail what recipes are within the Document Generator context, including their purpose and application.",
+      "sections": [],
+      "refs": [
+        "resource_2",
+        "resource_5",
+        "resource_4",
+        "resource_3",
+        "resource_6"
+      ]
+    },
+    {
+      "title": "Working with the Outline",
+      "prompt": "How to write the outline.json files that are required, which are used in two ways, to populate the template editing panel, and as input to the document_generator_recipe.json.  These outline.json",
+      "sections": [],
+      "refs": [
+        "resource_4",
+        "resource_6",
+        "resource_2"
+      ]
+    },
+    {
+      "title": "Future Developments and Ideas",
+      "prompt": "Outline potential future features and ideas for expanding the application's capabilities.\nThese include chat-driven recipes, so the document and template can be edited from a side chat assistant.  Also looking into use of MCP or REST API to drive this chat feature.  We want to look into more streamless ways to bring in resources, e.g. url links that bring in most recent changes, detecting auto changes in files, smart gathering of files.  Also smart-regeneration of document, so the entire doc is not regenerated each time, but sections and potentially subsections can be regenerated while other sections are \"locked in\" for user confidence and trust.",
+      "sections": [],
+      "refs": []
+    }
+  ]
+}
